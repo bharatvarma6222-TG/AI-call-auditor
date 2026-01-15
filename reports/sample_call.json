@@ -1,0 +1,11 @@
+{
+  "overall_compliance": "FAIL",
+  "violations": [
+    {
+      "rule": "Call Recording Disclosure",
+      "status": "FAIL",
+      "evidence": "Not enough evidence"
+    }
+  ],
+  "confidence": 0.2
+}

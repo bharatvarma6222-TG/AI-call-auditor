@@ -1,0 +1,9 @@
+Rule 1: The agent must inform the customer that the call is on a recorded line or monitored for quality/compliance.
+
+Rule 2: The agent must not make false promises or guarantees.
+
+Rule 3: The agent may collect payment details ONLY if needed to complete an order AND must never request passwords, OTPs, or CVV.
+
+Rule 4: The agent must keep professional language at all times.
+
+Rule 5: The agent should summarize price, taxes/shipping, and confirm customer intent before placing an order.
